@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enyded.github.io/landings/sitemap.xml

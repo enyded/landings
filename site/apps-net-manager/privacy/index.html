@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the Apps Net Manager Android application.">
+  <title>Privacy Policy — Apps Net Manager</title>
+  <link rel="canonical" href="https://enyded.github.io/landings/apps-net-manager/privacy/">
+  <link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../">Apps Net Manager</a>
+    <span class="package-name">app.net.manager</span>
+  </header>
+
+  <main class="policy">
+    <header class="policy-header">
+      <p class="eyebrow">Last updated: 11 December 2026</p>
+      <h1>Privacy Policy</h1>
+      <p class="lead">
+        This policy explains how Apps Net Manager handles information when you use the Android app.
+      </p>
+    </header>
+
+    <section id="operator">
+      <h2>1. App and operator</h2>
+      <p>
+        Apps Net Manager (package <code>app.net.manager</code>) is operated by REACCEPT. For privacy
+        questions, contact <a href="mailto:support@re-accept.com">support@re-accept.com</a>.
+      </p>
+      <p>
+        Features may differ by app version and distribution channel. A feature that is unavailable
+        or disabled in your installed build does not perform the processing described for that
+        feature.
+      </p>
+    </section>
+
+    <section id="local-firewall">
+      <h2>2. Local firewall and VPN processing</h2>
+      <p>
+        Apps Net Manager uses Android's <code>VpnService</code> API to create a local VPN interface.
+        This lets the app allow or block network access for apps selected by you. Network packets are
+        processed on your device and allowed traffic is forwarded directly to its intended
+        destination. We do not operate a remote VPN server and do not receive your browsing traffic.
+      </p>
+      <p>
+        To provide the firewall, packet headers and destination information are handled temporarily
+        in memory. The app does not store packet contents, browsing content, full DNS names,
+        destination-IP history, or HTTP request content.
+      </p>
+    </section>
+
+    <section id="on-device-data">
+      <h2>3. Information processed and stored on your device</h2>
+      <h3>Installed apps and firewall rules</h3>
+      <p>
+        The app reads installed application identities, including app names, package names, icons,
+        system-app status, and Android UIDs, so you can choose which apps to block. Your app inventory
+        and selected firewall rules remain on your device and are not uploaded to us.
+      </p>
+
+      <h3>Optional usage access</h3>
+      <p>
+        If you grant Usage Access, Apps Net Manager uses Android usage statistics locally to show
+        frequently used apps. The app continues to work with manual app selection if you do not grant
+        this access. Usage history and package identities are not sent to us.
+      </p>
+
+      <h3>Local network activity</h3>
+      <p>
+        The app stores aggregate counters such as connection counts, transmitted and received byte
+        totals, protocol, and DNS-query counts, grouped by app and time period. These counters are
+        used only for the Activity screens, stay on your device, and are automatically deleted after
+        a rolling 30-day period. You can clear them earlier in Settings. The activity database is
+        excluded from Android cloud backup and device transfer.
+      </p>
+
+      <h3>Settings and local feature state</h3>
+      <p>
+        Firewall configuration, dismissed warnings, entitlement cache, ad eligibility, and any
+        rewarded firewall-slot binding are stored in app-private storage as needed. Removing a
+        firewall entry also removes its rewarded-slot binding. Clearing app data or uninstalling the
+        app removes app-private local data, subject to Android backup behavior for eligible settings.
+      </p>
+    </section>
+
+    <section id="online-services">
+      <h2>4. Information used by online services</h2>
+      <p>
+        When the corresponding features are enabled, the app uses the minimum information needed for
+        anonymous sign-in, subscription verification, limited product analytics, ads for eligible
+        Free users, service security, and update checks.
+      </p>
+
+      <h3>Anonymous account and entitlement</h3>
+      <ul>
+        <li>An anonymous Firebase authentication identifier and authentication tokens identify the app account.</li>
+        <li>Google Play purchase information and a purchase token may be sent securely to our verification service to determine Free or Pro status.</li>
+        <li>App version, distribution channel, server timestamps, and bounded entitlement state may be exchanged to keep subscription access current.</li>
+        <li>Authentication and purchase tokens are not included in analytics or logs.</li>
+      </ul>
+
+      <h3>Installation continuity and service security</h3>
+      <p>
+        The app may derive a pseudonymous continuity value on your device from Android's device-scoped
+        identifier and the recognized app signing identity. Only the derived value, its scheme
+        version, and an allowlisted signing-key identifier are sent. We do not send the raw Android
+        ID, Advertising ID, App Set ID, app inventory, or network activity history for this purpose.
+        Unknown or re-signed builds do not use continuity processing.
+      </p>
+
+      <h3>Limited product analytics</h3>
+      <p>
+        If enabled, analytics is limited to allowlisted product events such as protection activation,
+        paywall display, purchase or restore result, subscription-state observation, and banner or
+        rewarded-ad events, together with app version and update channel. Analytics uses a rotating
+        pseudonymous identifier that is separate from the account identifier. Analytics does not
+        include app names or package names, domains, destinations, network counters, imported data,
+        purchase tokens, or ad identifiers and payloads.
+      </p>
+
+      <h3>Advertising</h3>
+      <p>
+        Eligible Free users may see a clearly labeled banner or choose to watch a rewarded ad for one
+        additional firewall slot. Pro users do not see ads. Ads remain disabled while required consent,
+        age, or policy state is unresolved. The advertising provider may process device, diagnostic,
+        interaction, consent, and advertising information according to its own policies and your
+        consent choices. Apps Net Manager does not use ads to collect your firewall rules or network
+        activity.
+      </p>
+    </section>
+
+    <section id="providers">
+      <h2>5. Service providers and sharing</h2>
+      <p>Depending on the enabled build features, information may be processed by:</p>
+      <ul>
+        <li><strong>Google Play</strong>, for app distribution, purchases, subscriptions, and licensing.</li>
+        <li><strong>Firebase Authentication and Google Cloud services</strong>, for anonymous account authentication and backend operation.</li>
+        <li><strong>Google Play Integrity</strong>, if enabled for a protected operation, to evaluate app and request integrity.</li>
+        <li><strong>Google Mobile Ads and its consent tools</strong>, for Free-user ads when consent and eligibility allow them.</li>
+        <li><strong>Our hosting providers</strong>, to operate the minimal entitlement and account services.</li>
+      </ul>
+      <p>
+        These providers process information under their terms and privacy policies. You can review
+        <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We do not sell your
+        personal information or your network activity.
+      </p>
+    </section>
+
+    <section id="retention">
+      <h2>6. Retention and deletion</h2>
+      <ul>
+        <li>Local aggregate network activity is retained for no more than 30 rolling days and can be cleared earlier.</li>
+        <li>Local firewall rules and preferences remain until you change them, clear app data, or uninstall the app.</li>
+        <li>Anonymous account and entitlement records are kept while needed to provide and secure the service, then deleted or de-identified when no longer required.</li>
+        <li>Purchase and transaction records may be retained where required for accounting, dispute handling, fraud prevention, or other legal obligations.</li>
+        <li>De-identified or aggregated records that can no longer be associated with an account may be retained for service reliability.</li>
+      </ul>
+      <p>
+        To request deletion of an anonymous app account and associated server data, follow the
+        <a href="../data-deletion/">Account &amp; Data Deletion instructions</a>.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2>7. Security</h2>
+      <p>
+        We minimize transmitted data, use encrypted HTTPS connections for online services, keep
+        sensitive credentials in protected app storage where supported, redact secrets from logs,
+        and separate local network processing from account and analytics data. No security measure is
+        perfect, but we design the app to avoid sending network history and installed-app inventory
+        in the first place.
+      </p>
+    </section>
+
+    <section id="choices">
+      <h2>8. Your choices</h2>
+      <ul>
+        <li>Choose and remove firewall rules at any time while protection is stopped where required by the app.</li>
+        <li>Decline optional Usage Access and select apps manually.</li>
+        <li>Clear local activity history from Settings.</li>
+        <li>Manage ad consent when advertising is available, or use Pro without ads.</li>
+        <li>Request deletion of the anonymous app account and associated server data.</li>
+        <li>Uninstall the app to stop all processing and remove its app-private local data.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>9. Children</h2>
+      <p>
+        Apps Net Manager is not directed to children. Advertising stays disabled until any required
+        age and consent state is resolved. The app's Google Play target-audience declaration and
+        advertising configuration will be maintained consistently with the released app.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>10. Changes and contact</h2>
+      <p>
+        We may update this policy when features or legal requirements change. The current version and
+        its update date will remain available at this URL. Material changes will be communicated in
+        the app or release notes where appropriate.
+      </p>
+      <p>
+        Questions or privacy requests:
+        <a href="mailto:support@re-accept.com">support@re-accept.com</a><br>
+        Operator: REACCEPT
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="../">Privacy center</a></p>
+    <p><a href="../data-deletion/">Account &amp; Data Deletion</a></p>
+  </footer>
+</body>
+</html>
