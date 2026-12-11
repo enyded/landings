@@ -2,9 +2,9 @@
 
 Public repository: `https://github.com/enyded/landings.git`
 
-This standalone repository publishes policy pages for Apps Net Manager and future projects from
-`site/`. The workflow at `.github/workflows/publish-pages.yml` uploads only that directory. Each app
-must keep its documents under a stable, app-specific path.
+This standalone repository publishes policy pages for Apps Net Manager and future projects directly
+from the repository root through GitHub Pages branch deployment. Each app must keep its documents
+under a stable, app-specific path.
 
 ## Required before publication
 
@@ -23,16 +23,15 @@ must keep its documents under a stable, app-specific path.
 Find unresolved publication markers with:
 
 ```powershell
-rg -n "DEVELOPER_NAME|CONTACT_EMAIL|Publication draft" site
+rg -n "DEVELOPER_NAME|CONTACT_EMAIL|Publication draft" apps-net-manager
 ```
 
 ## Publish with GitHub Pages
 
-1. Add the public GitHub remote and push the default branch.
-2. In the repository, open **Settings > Pages**.
-3. Under **Build and deployment**, select **GitHub Actions** as the source.
-4. Run the `Publish GitHub Pages` workflow, or push a change under `site/`.
-5. Verify that the site is public over HTTPS and works without signing in.
+1. Push changes to `main`.
+2. In **Settings > Pages**, keep branch deployment set to `main` and `/(root)`.
+3. Wait for the `pages build and deployment` workflow to complete.
+4. Verify that the site is public over HTTPS and works without signing in.
 
 Apps Net Manager URLs:
 
@@ -41,7 +40,7 @@ Apps Net Manager URLs:
 - Account deletion: `https://enyded.github.io/landings/apps-net-manager/data-deletion/`
 
 The pages use relative navigation links so repository-path hosting remains portable. Add a new
-top-level directory under `site/` and a root-index card for each future project.
+top-level directory and a root-index card for each future project.
 
 ## Play Console follow-up
 
